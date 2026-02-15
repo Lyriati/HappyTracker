@@ -1,0 +1,20 @@
+{
+  "Author": "Happy-face Happy-dog",
+  "Name": "Happy Tracker",
+  "InternalName": "HappyDogTracker",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "The chances of Happy being nearby are slim but never zero. A Dalamud plugin that tracks a specific character and displays a minimap marker and distance announcements.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "sample",
+    "plugin",
+    "goats"
+  ],
+  "DalamudApiLevel": 14,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "meow",
+  "AcceptsFeedback": true
+}
